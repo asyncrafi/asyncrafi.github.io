@@ -1,6 +1,6 @@
 # Md Shamsuzzaman (Rafi) — Software Engineer
 
-> Portfolio: https://asyncrafi.github.io/portfolio/
+> Portfolio: https://asyncrafi.github.io/
 > GitHub: https://github.com/asyncrafi
 > LinkedIn: https://www.linkedin.com/in/asyncrafi
 > Email: shamsuzzaman.rafi@gmail.com
