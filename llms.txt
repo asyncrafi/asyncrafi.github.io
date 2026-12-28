@@ -1,0 +1,29 @@
+# Md Shamsuzzaman (Rafi) — Software Engineer
+
+> Portfolio: https://asyncrafi.github.io/portfolio/
+> GitHub: https://github.com/asyncrafi
+> LinkedIn: https://www.linkedin.com/in/asyncrafi
+> Email: shamsuzzaman.rafi@gmail.com
+
+Software engineer focused on scalable backend systems, REST/GraphQL APIs, asynchronous pipelines, and AI-powered mobile applications.
+
+## Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, HTMX
+- **Backend:** Python, Django, Django REST Framework, FastAPI, Flask, Celery
+- **Databases:** PostgreSQL, SQLite, Redis
+- **DevOps:** Docker, Linux, Nginx, GitHub Actions
+- **Mobile:** Flutter, Dart, Android, iOS
+- **Platforms:** GitHub, AWS, Azure, DigitalOcean, Vercel, Railway, Supabase, Hostinger
+
+## Experience
+- **Kodevio Limited** — Software Engineer (Present): Scalable backend systems using Python, Django, DRF, PostgreSQL, and third-party API integrations.
+- **Betopia Limited** — Back End Developer (2025): Production backends for AI-driven mobile apps shipped to the App Store and Play Store using Celery, Redis, OpenAI API, and Docker.
+- **Opteq** — Back End Developer (2024): AI content automation platforms, multi-tenant backend architectures, LLM inference pipelines, PostgreSQL, and Docker.
+- **Devxhub** — Back End Developer Intern (2023): GraphQL and REST APIs for healthcare clinic management, billing automation, JWT auth, Django, Docker, and PostgreSQL.
+
+## Shipped Projects
+- **ChatterBee** (iOS & Android): AAC communication and voice-output app with linked caregiver accounts and real-time notifications. https://apps.apple.com/us/app/chatterbee/id6761066125
+- **HRlynx** (iOS & Android): AI-powered HR hub with QuickScan news summaries, job discovery, resume tailoring, and AI HR expert personas. https://apps.apple.com/us/app/hrlynx/id6752120098
+- **Preachly** (iOS): Faith-based Q&A and Scripture exploration app with personalized depth, streaks, badges, and weekly check-ins. https://apps.apple.com/au/app/preachly/id6753197639
+- **Rince** (Android): On-demand mobile car wash marketplace supporting both customers and service providers. https://play.google.com/store/apps/details?id=com.tawfiq.rince&hl=en
+- **Valorrea Faith** (iOS): Daily devotional and spiritual growth app featuring daily prayers, reflections, and faith streaks. https://apps.apple.com/us/app/valorrea-faith/id6841295642
