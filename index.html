@@ -496,8 +496,8 @@
           setTimeout(updateNavState, 3000);
         }
 
-        // Contact Message Form Submit Handler (In-Button State Morphing)
-        document.addEventListener('submit', function (e) {
+        // Contact Message Form Submit Handler (Real Cloudflare Worker -> Telegram Delivery)
+        document.addEventListener('submit', async function (e) {
           const form = e.target.closest('#contact-connect-form');
           if (!form) return;
           e.preventDefault();
@@ -507,7 +507,11 @@
           const emailInput = form.querySelector('#connect-email');
           const msgInput = form.querySelector('#connect-message');
 
-          if (!nameInput?.value.trim() || !emailInput?.value.trim() || !msgInput?.value.trim()) {
+          const name = nameInput?.value.trim() || '';
+          const email = emailInput?.value.trim() || '';
+          const message = msgInput?.value.trim() || '';
+
+          if (!name || !email || !message) {
             if (submitBtn) {
               submitBtn.style.animation = 'connect-shake 0.4s ease';
               setTimeout(() => { submitBtn.style.animation = ''; }, 450);
@@ -515,12 +519,27 @@
             return;
           }
 
+          const defaultBtnHTML = '<span class="connect-btn-text">Send Message</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="connect-btn-arrow"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+
           if (submitBtn) {
             submitBtn.disabled = true;
             submitBtn.innerHTML = '<span class="connect-btn-spinner" aria-hidden="true"></span><span class="connect-btn-text">Sending...</span>';
           }
 
-          setTimeout(() => {
+          try {
+            const res = await fetch('https://portfolio-contact.alenrafi1511-f0b.workers.dev', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json',
+              },
+              body: JSON.stringify({ name, email, message }),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || data.ok === false) {
+              throw new Error(data.error || 'Failed to send message');
+            }
+
             if (submitBtn) {
               submitBtn.innerHTML = '<svg class="connect-btn-check" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.8 14.2l-3.9-3.9 1.41-1.41 2.49 2.49 5.89-5.89 1.41 1.41-7.3 7.3z"/></svg><span class="connect-btn-text">Message Sent</span>';
             }
@@ -529,10 +548,20 @@
             setTimeout(() => {
               if (submitBtn) {
                 submitBtn.disabled = false;
-                submitBtn.innerHTML = '<span class="connect-btn-text">Send Message</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="connect-btn-arrow"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+                submitBtn.innerHTML = defaultBtnHTML;
               }
             }, 4000);
-          }, 700);
+          } catch (err) {
+            if (submitBtn) {
+              submitBtn.innerHTML = '<span class="connect-btn-text">Failed — Try Again</span>';
+              submitBtn.style.animation = 'connect-shake 0.4s ease';
+              setTimeout(() => {
+                submitBtn.style.animation = '';
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = defaultBtnHTML;
+              }, 2500);
+            }
+          }
         });
 
         // Download CV Click Handler
