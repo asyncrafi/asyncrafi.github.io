@@ -3,9 +3,18 @@
 > Portfolio: https://asyncrafi.github.io/
 > GitHub: https://github.com/asyncrafi
 > LinkedIn: https://www.linkedin.com/in/asyncrafi
+> X: https://x.com/asyncrafi
 > Email: shamsuzzaman.rafi@gmail.com
+> Location: Dhaka, Bangladesh
 
-Backend-focused software engineer working with Python, Django, PostgreSQL, and Docker to build APIs, background jobs, and AI features for web and mobile apps.
+Backend-focused software engineer building custom web applications, mobile apps (iOS & Android), AI apps, AI web applications, and API/third-party integrations with Python, Django, PostgreSQL, Celery, Redis, and Docker.
+
+## What I Build
+- **Web Applications:** Custom web apps, SaaS tools, dashboards, admin systems, and multi-tenant backends
+- **Mobile Apps & Backends:** iOS and Android apps (Flutter, Dart) and production APIs serving live App Store and Google Play apps
+- **AI Apps & Integrations:** AI-powered mobile apps, AI web applications, LLM content pipelines, OpenAI API integrations, and automation workflows
+- **API & Third-Party Integrations:** REST APIs, GraphQL APIs, JWT/OAuth auth, push notifications, webhooks, and external service integrations
+- **Infrastructure & DevOps:** PostgreSQL optimization, Redis caching, Celery background jobs, Docker containers, Linux servers, Nginx, and GitHub Actions CI/CD
 
 ## Tech Stack
 - **Frontend:** HTML, CSS, JavaScript, Tailwind CSS, Bootstrap, HTMX
@@ -18,8 +27,8 @@ Backend-focused software engineer working with Python, Django, PostgreSQL, and D
 ## Experience
 - **Kodevio Limited** — Software Engineer (Present): Building backend APIs, PostgreSQL schemas, auth, and third-party integrations with Python, Django, and DRF.
 - **Betopia Limited** — Back End Developer (2025): Built production backends, RSS pipelines, and LLM workflows for iOS and Android AI apps using Celery, Redis, OpenAI API, and Docker.
-- **Opteq** — Back End Developer (2024): Built multi-tenant content automation tools, LLM task queues, and Dockerized PostgreSQL services.
-- **Devxhub** — Back End Developer Intern (2023): Built GraphQL and REST APIs, billing automation, and JWT auth for a healthcare clinic platform.
+- **Opteq** — Back End Developer (2024): Built multi-tenant content automation tools with OpenAI API, Celery task queues, PostgreSQL optimization, and Docker.
+- **Devxhub** — Back End Developer Intern (2023): Built GraphQL and REST APIs with Django and PostgreSQL, automated clinic billing (80% error reduction), JWT auth, and Docker deployments.
 
 ## Apps I've Worked On
 - **ChatterBee** (iOS & Android): Helps non-speaking users communicate with symbols and voice while keeping parents and caregivers synced in real time. https://apps.apple.com/us/app/chatterbee/id6761066125
