@@ -2077,14 +2077,74 @@ html, body {
   border: 0 !important;
   padding: 0 !important;
   box-shadow: none !important;
+  display: block !important;
+}
+.projects-panel-card.is-media-fill .projects-panel-label,
+.project-tab-mobile-media.is-media-fill .project-tab-mobile-media-label {
+  display: none !important;
 }
 .projects-panel-card.is-media-fill .projects-panel-image,
 .project-tab-mobile-media.is-media-fill .project-tab-mobile-image {
   border: 0 !important;
   background: #000 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
 }
 .project-tab-title-icon.is-original {
   filter: none !important;
   object-fit: contain !important;
   border-radius: 0.18em !important;
+}
+
+/* Bigger, crisper app preview showcase on desktop (fits cleanly in viewport) */
+@media (min-width: 1025px) {
+  .projects-shell {
+    --projects-panel-size: clamp(22rem, calc(100svh - 21rem), 30rem) !important;
+  }
+  .projects-pin {
+    padding-top: clamp(72px, 8svh, 108px) !important;
+    padding-bottom: 48px !important;
+    align-items: center !important;
+  }
+  .projects-stage {
+    gap: 16px !important;
+  }
+  .projects-panel {
+    width: min(100%, var(--projects-panel-size)) !important;
+    align-self: center !important;
+    justify-self: end !important;
+  }
+  .projects-header-number {
+    width: min(100%, var(--projects-panel-size)) !important;
+  }
+  .project-tab {
+    grid-template-columns: minmax(0, 1.85fr) minmax(0, 2.2fr) !important;
+    align-items: center !important;
+    gap: 48px !important;
+    padding: 8px 0 !important;
+  }
+}
+
+@media (max-width: 1320px) and (min-width: 1025px) {
+  .projects-shell {
+    --projects-panel-size: clamp(20rem, calc(100svh - 22rem), 27rem) !important;
+  }
+}
+
+@media (max-height: 860px) and (min-width: 1025px) {
+  .projects-shell {
+    --projects-panel-size: clamp(19rem, calc(100svh - 22rem), 25.5rem) !important;
+  }
+}
+
+/* Uncropped square app preview on mobile */
+@media (max-width: 1024px) {
+  .project-tab-mobile-media.is-media-fill {
+    aspect-ratio: 1 / 1 !important;
+    max-width: 440px !important;
+    margin: 18px auto 8px !important;
+    border-radius: 0 !important;
+    background: #000 !important;
+  }
 }
