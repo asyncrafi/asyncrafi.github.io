@@ -2069,3 +2069,22 @@ html, body {
     white-space: nowrap;
   }
 }
+
+/* Seamless borderless project showcase cards & crisp app icons */
+.projects-panel-card.is-media-fill,
+.project-tab-mobile-media.is-media-fill {
+  background: #000 !important;
+  border: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+.projects-panel-card.is-media-fill .projects-panel-image,
+.project-tab-mobile-media.is-media-fill .project-tab-mobile-image {
+  border: 0 !important;
+  background: #000 !important;
+}
+.project-tab-title-icon.is-original {
+  filter: none !important;
+  object-fit: contain !important;
+  border-radius: 0.18em !important;
+}
