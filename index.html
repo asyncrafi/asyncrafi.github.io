@@ -168,7 +168,7 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-X50Ikt_1.js?v=38"></script>
+    <script type="module" crossorigin src="./assets/index-X50Ikt_1.js?v=39"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CGH_cqr6.css?v=30">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./styles.css?v=44">
@@ -725,14 +725,19 @@
           }
         });
 
-        // Download CV Click Handler
+        // Download CV Click Handler (direct PDF download)
         document.addEventListener('click', function (e) {
           const cvBtn = e.target.closest('#connect-download-cv');
           if (!cvBtn) return;
           const href = cvBtn.getAttribute('href');
           if (!href || href === '#' || href === '#download-cv') {
             e.preventDefault();
-            window.open('mailto:shamsuzzaman.rafi@gmail.com?subject=CV%20Request%20-%20Md%20Shamsuzzaman%20(Rafi)&body=Hi%20Rafi,%20I%20would%20love%20to%20review%20your%20CV/Resume.', '_blank');
+            const link = document.createElement('a');
+            link.href = './assets/Md-Shamsuzzaman-Rafi-CV.pdf';
+            link.download = 'Md-Shamsuzzaman-Rafi-CV.pdf';
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
           }
         });
 
