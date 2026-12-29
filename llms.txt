@@ -35,3 +35,4 @@ Backend-focused software engineer building custom web applications, mobile apps 
 - **Preachly** (iOS): Lets people ask questions about faith and Scripture with personalized answers, saved notes, streaks, and weekly check-ins. https://apps.apple.com/au/app/preachly/id6753197639
 - **Rince** (Android): On-demand car wash booking app connecting drivers with nearby service providers. https://play.google.com/store/apps/details?id=com.tawfiq.rince&hl=en
 - **Valorrea Faith** (iOS): Simple daily app for prayers, reflections, habit streaks, and personal profiles. https://apps.apple.com/us/app/valorrea-faith/id6841295642
+- **ArchDune** (Web): Architecture community platform featuring curated student and professional projects, design competitions, courses, and publications. https://archdune.com/
