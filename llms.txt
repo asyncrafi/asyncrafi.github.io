@@ -27,7 +27,6 @@ Backend-focused software engineer building custom web applications, mobile apps 
 ## Experience
 - **Kodevio Limited** — Software Engineer (Present): Building backend APIs, PostgreSQL schemas, auth, and third-party integrations with Python, Django, and DRF.
 - **Betopia Limited** — Back End Developer (2025): Built production backends, RSS pipelines, and LLM workflows for iOS and Android AI apps using Celery, Redis, OpenAI API, and Docker.
-- **Opteq** — Back End Developer (2024): Built multi-tenant content automation tools with OpenAI API, Celery task queues, PostgreSQL optimization, and Docker.
 - **Devxhub** — Back End Developer Intern (2023): Built GraphQL and REST APIs with Django and PostgreSQL, automated clinic billing (80% error reduction), JWT auth, and Docker deployments.
 
 ## Apps I've Worked On
